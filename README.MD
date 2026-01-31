@@ -1,4 +1,25 @@
-# Mars Robot Kata
+#  Mars Rover Kata - TDD & Refactoring Practice
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![TDD](https://img.shields.io/badge/Methodology-TDD-blue?style=for-the-badge)
+
+## About This Project
+
+This repository contains my implementation of the famous **Mars Rover Kata**. Unlike a standard algorithmic solution, the primary goal of this exercise was to practice **Test-Driven Development (TDD)** and **Refactoring** patterns in a disciplined way.
+
+### Learning Objectives & Approach
+*   **Strict TDD Cycle:** Following the *Red-Green-Refactor* loop to ensure every line of production code is backed by a test.
+*   **Clean Code Principles:** prioritizing readability and maintainability over clever "one-liners".
+*   **Refactoring:** I implemented the solution and then iteratively improved the design, benchmarking my decisions against **Sandro Mancuso's** approach to Software Craftsmanship. This helped me understand not just *how* to decouple direction logic, but *why* certain patterns (like State or Strategy) apply better in this context.
+
+### 🛠️ Tech Stack
+*   **Language:** Java
+*   **Testing Framework:** JUnit 5
+*   **Build Tool:** Maven/Gradle (adjust based on what you used)
+
+---
+*(Below are the original instructions for the Kata)*
 
 ## Instructions
 
