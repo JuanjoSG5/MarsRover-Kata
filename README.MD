@@ -13,7 +13,7 @@ This repository contains my implementation of the famous **Mars Rover Kata**. Un
 *   **Clean Code Principles:** prioritizing readability and maintainability over clever "one-liners".
 *   **Refactoring:** I implemented the solution and then iteratively improved the design, benchmarking my decisions against **Sandro Mancuso's** approach to Software Craftsmanship. This helped me understand not just *how* to decouple direction logic, but *why* certain patterns (like State or Strategy) apply better in this context.
 
-### 🛠️ Tech Stack
+### Tech Stack
 *   **Language:** Java
 *   **Testing Framework:** JUnit 5
 *   **Build Tool:** Maven/Gradle (adjust based on what you used)
